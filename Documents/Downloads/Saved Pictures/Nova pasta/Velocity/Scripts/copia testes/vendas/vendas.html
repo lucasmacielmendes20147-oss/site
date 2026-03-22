@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Formulário</title>
+  <link rel="stylesheet" href="vendas.css">
+</head>
+
+<body>
+  <h1>Crie seu site aqui, ou talvez um aplicativo que automatize suas tarefas é aqui mesmo.</h1>
+  <h2>Faça seu pededi e nós manderemos um email e respondemos seu pedido.</h2>
+  <button onclick="location.href='#info'" class Botao>Faça seu pedido agora</button>
+
+  <div id="info" class="modal">
+    <div class="caixa">
+
+      <h2>Enviar Informações</h2>
+
+      <form action="https://formspree.io/f/xyknanpr" method="POST">
+      
+        <input type="email" name="email" placeholder="Seu email" required><br><br>
+
+        <textarea name="mensagem" placeholder="O que você quer fazer"></textarea><br><br>
+
+        <button type="submit">Enviar</button>
+
+      </form>
+
+      <br>
+      <a href="#">Fechar</a>
+
+    </div>
+  </div>
+
+</body>
+</html>
